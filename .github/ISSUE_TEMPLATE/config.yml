@@ -1,7 +1,7 @@
 blank_issues_enabled: false
 contact_links:
   - name: "Feature suggestions / اقتراحات الميزات"
-    url: https://github.com/XenonBots/community/discussions
+    url: https://github.com/XenonBots/community/discussions/categories/ideas
     about: "Discuss an idea with the community / ناقش فكرتك مع المجتمع"
   - name: "Discord support / دعم Discord"
     url: https://discord.gg/hp74f9JFA4
