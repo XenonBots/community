@@ -1,11 +1,11 @@
 blank_issues_enabled: false
 contact_links:
-  - name: "Feature suggestions / اقتراحات الميزات"
+  - name: Feature suggestions
     url: https://github.com/XenonBots/community/discussions/categories/ideas
-    about: "Discuss an idea with the community / ناقش فكرتك مع المجتمع"
-  - name: "Discord support / دعم Discord"
+    about: Discuss an idea with the community
+  - name: Discord support
     url: https://discord.gg/hp74f9JFA4
-    about: "Get help with setup, your account, or billing / المساعدة في الإعداد والحساب والفوترة"
-  - name: "Private security report / بلاغ أمني خاص"
+    about: Get help with setup, your account, or billing
+  - name: Private security report
     url: https://github.com/XenonBots/community/security/advisories/new
-    about: "Report vulnerabilities privately / أبلغ عن الثغرات بشكل خاص"
+    about: Report vulnerabilities privately

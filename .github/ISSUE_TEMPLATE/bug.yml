@@ -1,5 +1,5 @@
-name: "Bug report / بلاغ خطأ"
-description: "Report a reproducible problem in XenonBots / بلّغ عن مشكلة قابلة للتكرار"
+name: "Bug report"
+description: "Report a reproducible problem in XenonBots"
 title: "[Bug] "
 labels: ["bug"]
 body:
@@ -7,11 +7,10 @@ body:
     attributes:
       value: |
         Issues are public. Remove personal details, private links, and credentials from your report.
-        البلاغات علنية. احجب التفاصيل الشخصية والروابط الخاصة وبيانات الدخول.
   - type: dropdown
     id: area
     attributes:
-      label: "Area / القسم"
+      label: "Area"
       options:
         - Dashboard
         - Welcome & Goodbye
@@ -25,22 +24,22 @@ body:
   - type: textarea
     id: steps
     attributes:
-      label: "Steps to reproduce / خطوات تكرار المشكلة"
+      label: "Steps to reproduce"
     validations:
       required: true
   - type: textarea
     id: expected
     attributes:
-      label: "Expected result / النتيجة المتوقعة"
+      label: "Expected result"
     validations:
       required: true
   - type: textarea
     id: actual
     attributes:
-      label: "Actual result / النتيجة الفعلية"
+      label: "Actual result"
     validations:
       required: true
   - type: textarea
     id: evidence
     attributes:
-      label: "Optional screenshot or error / لقطة أو رسالة خطأ اختيارية"
+      label: "Optional screenshot or error"
