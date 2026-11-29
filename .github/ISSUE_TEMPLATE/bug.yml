@@ -1,0 +1,46 @@
+name: "Bug report / بلاغ خطأ"
+description: "Report a reproducible problem in XenonBots / بلّغ عن مشكلة قابلة للتكرار"
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Issues are public. Remove personal details, private links, and credentials from your report.
+        البلاغات علنية. احجب التفاصيل الشخصية والروابط الخاصة وبيانات الدخول.
+  - type: dropdown
+    id: area
+    attributes:
+      label: "Area / القسم"
+      options:
+        - Dashboard
+        - Welcome & Goodbye
+        - Tickets
+        - Moderation & protection
+        - Levels & giveaways
+        - Logs & alerts
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: "Steps to reproduce / خطوات تكرار المشكلة"
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: "Expected result / النتيجة المتوقعة"
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: "Actual result / النتيجة الفعلية"
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: "Optional screenshot or error / لقطة أو رسالة خطأ اختيارية"
