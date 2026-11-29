@@ -4,7 +4,7 @@ Official home for public bug reports and feature discussions for XenonBots.
 
 | I want to… | Where to go |
 | --- | --- |
-| Learn how to set up a feature | [Documentation](https://xenonbots.github.io/docs/) |
+| Learn how to set up a feature | [Documentation](https://docs.xenonbots.com/) |
 | Report a reproducible issue | [Open a bug report](https://github.com/XenonBots/community/issues/new/choose) |
 | Suggest a feature | [Start a discussion](https://github.com/XenonBots/community/discussions/categories/ideas) |
 | Get help with my server, account, or billing | [Discord support](https://discord.gg/hp74f9JFA4) |
